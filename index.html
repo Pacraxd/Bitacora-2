@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BITACORA 2</title>
+    <link rel="stylesheet" href="css/css.css">
+
+</head>
+<body>
+    <img src="https://i.pinimg.com/736x/ec/d1/1f/ecd11f0b839b0ee2600116e6c0cfb939.jpg">
+    <p>Diego Eduardo Limon Garcia. Matricula 257455. Miercoles 17 de febrero de 2026</p>
+    <h1>Bitacora 2</h1>
+    <nav>
+        <a href="#pos">Position</a>
+        <a href="#dis">Display</a>
+        <a href="#ref">Referencias Avanzadas</a>
+        <a href="#form">Form, input, CSS input</a>
+        <a href="#tab">Tablas</a>
+    </nav>
+    <h2 id="pos">Position</h2>
+    <p>Especifica el tipo de metodo de posicion, posee cinco propiedades</p>
+    <ul>
+        <li>Static</li>
+        <li>Relative</li>
+        <li>Fixed</li>
+        <li>Absolute</li>
+        <li>Sticky</li>
+    </ul>
+    <p>Los elementos se posicionan utilizando las propiedades top, bottom, left, right y z index</p>
+    <p>Pero estas propiedades funcionan de manera diferente dependiendo del valor de la posicion</p>
+    <h3>Position: static;</h3>
+    <p>Los elementos HTML se posicionan estaticos de forma predeterminada. Los elementos posicionados estaticos no se ven afectados por las propiedades top, bottom, left, right y z index</p>
+    <p>Un elemento position static no esta posicionado de ninguna manera especial: Siempre se posiciona de acuerdo con el flujo de la pagina</p>
+    <h3>Position: relative;</h3>
+    <p>Un elemento con position: relative; esta posicionado en relacion a su posicion normal. El posicionamiento relativo desplaza un elemento respecto de su posicion original establecida mediante el posicionamiento normal</p>
+    <p>El desplazamiento de la caja se controla con las propiedades top, bottom, left, right y z index. Los demas elementos no ocuparan el espacio que deja el elemento desplazado</p>
+    <h3>Position: absolute;</h3>
+    <p>El posicionamiento absoluto se emplea para establecer de forma exacta la posicion en la que se muestra la caja de un elemento</p>
+    <p>La nueva posicion del elemento se indica mediante las propiedades top, bottom, left, right y z index que en este caso dependen del posicionamiento del elemento contenedor cuando tiene una posicion diferente a static</p>
+    <p>Cuando un elemento se posiciona de forma absoluta, el resto de elementos de la pagina se ven afectados y modifican su posicion. Los demas elementos ocuparan el espacio que deja el elemento desplazado y es probable que se produzcan solapamientos con otros elementos</p>
+    <h3>Position: fixed;</h3>
+    <p>Un elemento con position: fixed; esta ubicado en relacion con la ventana grafica, lo que significa que siempre permanece en el mismo lugar, incluso si la pagina se desplaza. Las propiedades top, bottom, left y right se utilizan para posicionar el elemento</p>
+    <p>Un elemento fijo no deja un espacio en la pagina donde normalmente se ubicaria</p>
+    <h3>Position: sticky;</h3>
+    <p>Un elemento con position: sticky; se posiciona en funcion de la posicion de desplazamiento del usuario</p>
+    <p>Un elemento sticky alterna entre relativo y fijo, dependiendo de la posicion de desplazamiento. Se posiciona de forma relativa hasta que se encuentra una posicion de desplazamiento dada en la ventana grafica, luego se "pega" en su lugar (como position:fixed)</p>
+    <p>El maximo valor de z index es el 32 bit integer limit (2,147,483,647)</p>
+    <h2 id="dis">Display</h2>
+    <p>La propiedad display establece el tipo de caja que genera cada elemento</p>
+    <p>Cada elemento HTML tiene un valor de visualizacion predeterminado segun el tipo de elemento que sea. El valor de visualizacion predeterminado para la mayoria de los elementos es block o inline</p>
+    <h3>Propiedad display: block;</h3>
+    <p>Un elemento con display: block; siempre comienza en una nueva linea y ocupa todo el ancho disponible (se extiende hacia la izquierda y hacia la derecha tanto como sea posible)</p>
+    <p>Ejemplos de elementos con display block:</p>
+    <ul>
+        <li>&lt;div&gt;</li>
+        <li>&lt;h1-h6&gt;</li>
+        <li>&lt;p&gt;</li>
+        <li>&lt;form&gt;</li>
+        <li>&lt;jeader&gt;</li>
+        <li>&lt;footer&gt;</li>
+        <li>&lt;section&gt;</li>
+    </ul>
+    <h3>Propiedad display: inline;</h3>
+    <p>Un elemento inline no comienza en una nueva linea y solo ocupa el ancho que sea necesario</p>
+    <p>Ejemplos de elementos en linea:</p>
+    <ul>
+        <li>&lt;span&gt;</li>
+        <li>&lt;a&gt;</li>
+        <li>&lt;img&gt;</li>
+    </ul>
+    <h3>Propiedad display: inline-block;</h3>
+    <p>display: inline-block; permite establecer un ancho y una altura en el elemento. Ademas, con display: inline-block; se respetan los margin y padding, que con display: inline no son respetados</p>
+    <p>display: inline-block; no agrega un salto de linea despues del elemento, por lo que el elemento puede alinearse junto a otros elementos</p>
+    <h3>Propiedad display: none;</h3>
+    <p>display: none; se usa comunmente con javascript para ocultar y mostrar elemento cuando el usuario realiza alguna accion como pulsar un boton o un enlace sin eliminarlo ni crearlo nuevamente</p>
+    <p>display: none; hace que el elemento no genere ninguna caja. El resultado es que el elemento desaparece por completo de la pagina y no ocupa sitio, por lo que los elementos adyacentes ocupan su lugar</p>
+    <p>Si se utiliza la propiedad display: none; sobre un elemento, todos sus descendientes tambien desaparecen por completo de la pagina</p>
+    <h3>Propiedad display: table;</h3>
+    <p>Permite asignar un comportamiento de tabla a los elementos que haya dentro (anidados a la etiqueta donde estas colocando el display: table;)</p>
+    <p>Dentro de un elemento marcado como display: table; se pueden usar otra serie de valores de display que corresponden con los tables de distintas etiquetas HTML que usas en las tablas tradicionales</p>
+    <p>display: table-row; Actua como un elemento fila, etiqueta "tr"</p>
+    <p>display: table-cell; Etiquetas que trabajan como una celda de tabla, etiqueta "td"</p>
+    <p>Para dar formato a las tablas existen varios atributos como:</p>
+    <ul>
+        <li>table-caption: se comportan como la etiqueta CAPTION</li>
+        <li>table-colum: se comportan como la etiqueta COL</li>
+        <li>table-colum-group: se comportan como la etiqueta COLGROUP</li>
+        <li>table-header-group: se comportan como la etiqueta TFOOT</li>
+        <li>table-header-group: comportamiento como la etiqueta THEAD</li>
+        <li>table-row-group: comportamiento como la etiqueta TBODY</li>
+    </ul>
+    <h2 id="ref">Referencias Avanzadas</h2>
+    <h3>Referenciando con el atributo id</h3>
+    <p>El atributo id es como un nombre que identifica al elemento. Esto significa que el valor de este atributo no puede ser duplicado. Este nombre debe ser unico en todo el documento</p>
+    <p>Para referenciar un elemento en particular usando el atributo id desde nuestro archivo CSS la regla debe ser declarada con el simbolo # al frente del valor que usamos para identificar el elemento:</p>
+    <p># texto 1{ font-size: 20px}</p>
+    <h3>Referenciando con el atributo class</h3>
+    <p>Muchas veces en lugar de utilizar el atributo id para propositos de estilos es mejor utilizar class</p>
+    <p>Este atributo es mas flexible y puede ser asignado a varios elementos HTML en el documento que comparten un diseño similar:</p>
+    <p>.texto1{font-size: 20px}</p>
+    <p>Para trabajar con el atributo class, debemos declarar la regla CSS con un punto antes del nombre</p>
+    <h3>Referenciando con pseudo clases</h3>
+    <p>CSS tambien incorpora nuevas pseudo clases que hacen la seleccion aun mas especifica</p>
+    <p>&lt;div id="wrapper"&gt;</p>
+    <p>&lt;p class="mitexto1"&gt; mi texto 1</p>
+    <p>&lt;p class="mitexto1"&gt; mi texto 2</p>
+    <p>&lt;p class="mitexto1"&gt; mi texto 3</p>
+    <p>&lt;p class="mitexto1"&gt; mi texto 4</p>
+    <p>&lt;/div&gt;</p>
+    <p>El codigo HTML anterior contiene cuatro elementos &lt;p&gt; que son hermanos entre si e hijos del mismo elemento &lt;div&gt;</p>
+    <p>Usando pseudo clases podemos aprovechar esta organizacion y referenciar un elemento especifico sin importar cuanto conocemos sobre sus atributos y el valor de los mismos</p>
+    <p>La pseudo clase es agregada usando dos puntos luego de la referencia y antes del nombre</p>
+    <p>La pseudo clase nth-child() nos permite encontrar un hijo especifico</p>
+    <p>p:nth-child(2) {background: #999999;}</p>
+    <p>Sin embargo esto genera mucho codigo y resulta imposible de aplicar en sitios webs dinamicos</p>
+    <p>Una alternativa para obtener el mismo resultado es aprovechar las palabras clave odd y even:</p>
+    <p>p:nth-child(odd) {background #999999;}</p>
+    <p>p:nth-child(even) {background #999999;}</p>
+    <p>Existen otras importantes pseudo clases relacionadas con esta ultima, como first-child, last-child y only child, algunas de ellas recientemente incorporadas</p>
+    <p>La pseudo clase first-child referencia solo el primer hijo, last child referencia solo el ultimo hijo, y only child afecta un elemento siempre y cuando sea el unico hijo disponible</p>
+    <p>Estas pseudo clases en particular no requieren palabras claves o parametros</p>
+    <p>Otra importante pseudo clase llamada not() es para realizar una negacion</p>
+    <p>A diferencia del selector universal utilizado previamente, la pseudo clase not() nos permite declarar una excepcion. Los estilos en la regla creada con esta pseudo clase seran asignados a todo elemento excepto aquellos incluidos en la referencia entre parentesis</p>
+    <p>En lugar de la palabra clave de un elemento podemos usar cualquier otra referencia que deseemos</p>
+    <h3>Referenciando con cualquier otro atributo</h3>
+    <p>Aunque los metodos de referencia estudiados anteriormente cubren un variado espectro de situaciones, a veces no son suficientes para encontrar el elemento exacto</p>
+    <p>La ultima version de CSS ha incorporado nuevas formas de referenciar elementos HTML. Una de ellas es el selector de atributo</p>
+    <p>Ahora se puede referenciar un elemento no solo por sus atributos id y class sino tambien a traves de cualquier otro atributo</p>
+    <p>CSS3 permite combinar "=" con otros para hacer una seleccion mas especifica:</p>
+    <p>p[name^="mi"] {font-size: 20px}</p>
+    <p>p[name$="mi"] {font-size: 20px}</p>
+    <p>p[name*="mi"] {font-size: 20px}</p>
+    <p>La regla con el selector ^= sera asignada a todo elemento &lt;p&gt; que contiene un atributo id con un valor comenzado en "mi" (por ejemplo "mitexto", "micasa")</p>
+    <p>La regla con el selector $= sera asignada a todo elemento &lt;p&gt; que contiene un atributo id con un valor finalizado en "mi" (por ejemplo "textomi", "casami")</p>
+    <p>La regla con el selector *= sera asignada a todo elemento &lt;p&gt; que contiene un atributo id con un valor que incluye el texto "mi" (por ejemplo "textomicasa")</p>
+    <h3>Nuevos selectores</h3>
+    <p>Hay algunos selectores mas que fueron agregados o que ahora son considerados parte de CSS3 y pueden ser utiles para nuestros diseños. Estos selectores usan los simbolos > + ~ para especificar la relacion entre elementos</p>
+    <h2 id="form">Form, input, CSS input</h2>
+    <h3>Elemento "input"</h3>
+    <p>Elemento "input" es el mas importante en un formulario. Puede ser mostrado en diferentes formas dependiendo del atributo "type"</p>
+    <h3>Elemento "form"</h3>
+    <p>Elemento HTML "form" define un formulario que se utiliza para recopilar informacion que el usuario escribe</p>
+    <h3>Agregar campos con fieldset</h3>
+    <p>El elemento "fieldset" se usa para agrupar datos relacionados en un formulario y el elemento "legend" define un titulo para el elemento fieldset</p>
+    <p>Nota: el archivo php es parte del servidor</p>
+    <h3>Password field</h3>
+    <p>El input type="password" crea un campo para un password</p>
+    <img src="https://media.geeksforgeeks.org/wp-content/uploads/20240306104536/HTML-input-type_password.png"><br>
+    <h3>Boton de reset</h3>
+    <p>El input type="reset" crea un boton de reset que limpia todos los campos o los valores inciales</p>
+    <img src="https://www.programiz.com/sites/tutorial2program/files/html-input-reset-example.png"><br>
+    <h3>Botones de radio</h3>
+    <p>El input type="radio" crea un boton de radio</p>
+    <img src="https://assets.hongkiat.com/uploads/css3-checkbox-radio/input-radio-preview.jpg"> <br>
+    <h3>Checkboxes</h3>
+    <p>El input type="checkboxes" crea un checkbox</p>
+    <img src="https://cdn.educba.com/academy/wp-content/uploads/2020/02/HTML-checkbox-Tag-1.jpg"><br>
+    <h3>Boton de entrada</h3>
+    <p>El input type="button" ejecuta un evento HTML</p>
+    <img src="https://media.geeksforgeeks.org/wp-content/uploads/20240519100208/HTML-Input-Type-Button.gif"><br>
+    <h3>Campo de archivo</h3>
+    <p>Input type="file"</p>
+    <img src="https://static.wixstatic.com/media/0f65e1_c4c4b7612bf64a37be388bc34f605047~mv2.png/v1/fill/w_901,h_423,al_c,q_90,enc_avif,quality_auto/0f65e1_c4c4b7612bf64a37be388bc34f605047~mv2.png"><br>
+    <h3>Campo de fecha</h3>
+    <p>El input type="date" es usado para campos que contienen una fecha</p>
+    <img src="https://media.geeksforgeeks.org/wp-content/uploads/20240509154646/input-type-date-in-dd-mm-yyyy-format-in-HTML.gif"><br>
+    <p>Dependiendo del soporte del navegador, puede aparecer un pop-up para elegir la fecha</p>
+    <p>Nota: type="date" no es soportado en Internet Explorer 11 y versiones anteriores</p>
+    <h3>Campo para email</h3>
+    <p>El input type="email" es usado para ingresar un correo electronico</p>
+    <img src="https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/HTML5_input_types/email_address_invalid.png"><br>
+    <p>Nota: type="email" no es soportado en Internet Explorer 11 y versiones anteriores</p>
+    <h3>Campo para telefono</h3>
+    <p>El input type="tel" es usado para ingresar un numero telefonico</p>
+    <img src="https://media.geeksforgeeks.org/wp-content/uploads/20240519125209/HTML-Input-Type-Tel.gif"><br>
+    <p>Nota: type="tel" no es soportado en Internet Explorer 11 y versiones anteriores</p>
+    <h2 id="tab">Tablas</h2>
+    <p>Las tablas HTML nos permiten organizar los datos en filas y columnas. Una tabla en HTML consta de celdas de tabla dentro de filas y columnas</p>
+    <p>Antes de la creacion de CSS, los elementos HTML &lt;table&gt; eran frecuentemente utilizados para la disposicion (posicionamiento) de una pagina. Este uso ha sido desalentado desde HTML 9 y el elemento no debe ser usado para dichos fines.</p>
+    <h3>¿Que es una tabla?</h3>
+    <p>Una tabla es un conjunto estructurado de datos distribuidos en filas y columnas (datos tabulados)</p>
+    <p>Una tabla permite buscar con rapidez y facilidad valores entre diferentes tipos de datos que indiquen algun tipo de conexion</p>
+    <p>Por ejemplo, una persona y su edad, o un dia de la semana o el horario de una piscina municipal</p>
+    <h3>Elementos de la tabla</h3>
+    <p>&lt;thead&gt;-Encabezado de la tabla</p>
+    <p>&lt;th&gt;-Celda del encabezado de la tabla</p>
+    <p>&lt;tbody&gt;-Cuerpo de la tabla</p>
+    <p>&lt;tr&gt;-Renglon de la tabla</p>
+    <p>&lt;td&gt;-Celdas de datos</p>
+    <p>&lt;caption&gt;-Usado para insertar captions</p>
+    <p>&lt;tfoot&gt;-Footer de la tabla</p><br>
+    <p>&lt;table&gt;: Define la tabla</p>
+    <p>&lt;caption&gt;: La etiqueta &lt;caption&gt; debe insertarse inmediatamente despues de la etiqueta &lt;table&gt;</p>
+    <p>&lt;thead&gt;: Encabezado de la tabla, define las categorias de la informacion de la tabla</p>
+    <p>&lt;th&gt;: Celda del encabezado de la tabla</p>
+    <p>&lt;tbody&gt;: Cuerpo de la tabla</p>
+    <p>&lt;tr&gt;: Celdas del renglon de la tabla. Dentro de un &lt;tr&gt; siembre debe de haber un &lt;td&gt;</p>
+    <p>&lt;colspan&gt;: Fusiona horizontalmente una celda</p>
+    <p>&lt;rowspan&gt;: Fusiona verticalmente una celda</p>
+</body>
+</html>
